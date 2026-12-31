@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Notifix</string>
+    <string name="xposed_description">基于 Android 17 重构：结合 ANIP 规范图标库、自定义图标与单色算法，修复原生/类原生通知图标异常</string>
+
+    <string name="nav_home">概览</string>
+    <string name="nav_apps">应用</string>
+    <string name="nav_library">图标库</string>
+    <string name="nav_settings">设置</string>
+
+    <string name="status_active">Xposed 模块已激活</string>
+    <string name="status_inactive">Xposed 模块未激活</string>
+    <string name="status_active_desc">已挂载至 SystemUI · 适配 Android 17 (API 37)</string>
+    <string name="status_inactive_desc">请在 LSPosed 中勾选「系统界面 (SystemUI)」并重启或重载系统界面</string>
+
+    <string name="action_hot_reload">热刷新通知</string>
+    <string name="action_restart_systemui">重启 SystemUI</string>
+    <string name="action_sync_anip">同步 ANIP</string>
+    <string name="action_send_test">测试通知</string>
+
+    <string name="channel_sync_name">SystemUI 热刷新信号</string>
+    <string name="channel_test_name">通知图标测试预览</string>
+</resources>

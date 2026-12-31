@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Notifix</string>
+    <string name="xposed_description">Refactored for Android 17: Fix non-compliant notification icons with ANIP, custom icons, and monochrome algorithms</string>
+
+    <string name="nav_home">Overview</string>
+    <string name="nav_apps">Apps</string>
+    <string name="nav_library">ANIP</string>
+    <string name="nav_settings">Settings</string>
+
+    <string name="status_active">Xposed Module Active</string>
+    <string name="status_inactive">Xposed Module Inactive</string>
+    <string name="status_active_desc">Hooked into SystemUI · Ready for Android 17 (API 37)</string>
+    <string name="status_inactive_desc">Enable Notifix in LSPosed for SystemUI, then reboot or restart SystemUI</string>
+
+    <string name="action_hot_reload">Hot Reload</string>
+    <string name="action_restart_systemui">Restart SystemUI</string>
+    <string name="action_sync_anip">Sync ANIP</string>
+    <string name="action_send_test">Test Notification</string>
+
+    <string name="channel_sync_name">SystemUI Sync Signal</string>
+    <string name="channel_test_name">Notification Preview Test</string>
+</resources>
